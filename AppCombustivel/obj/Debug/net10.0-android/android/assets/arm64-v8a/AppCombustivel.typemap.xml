@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="AppCombustivel" mvid="fac868693916412a951077c7a6a10349">
+  <java-to-managed>
+    <entry java-name="crc6414046dfee5644fa8/MainActivity" managed-name="AppCombustivel.MainActivity, AppCombustivel" managed-type-token-id="33554441" />
+    <entry java-name="crc6414046dfee5644fa8/MainApplication" managed-name="AppCombustivel.MainApplication, AppCombustivel" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6414046dfee5644fa8/MainActivity" managed-name="AppCombustivel.MainActivity, AppCombustivel" managed-type-token-id="33554441" />
+    <entry java-name="crc6414046dfee5644fa8/MainApplication" managed-name="AppCombustivel.MainApplication, AppCombustivel" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>
